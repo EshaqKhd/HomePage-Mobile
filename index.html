@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bazaaria — فروشگاه آنلاین</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="left">
+      <button class="menu-toggle" aria-label="منو">&#9776;</button>
+      <div class="logo">🛍️ Bazaaria</div>
+    </div>
+    <div class="right">
+      <button class="cart-btn" aria-label="سبد خرید">🛒<span class="cart-count">0</span></button>
+    </div>
+
+    <nav class="nav" aria-hidden="true">
+      <a href="#hero">خانه</a>
+      <a href="#features">ویژگی‌ها</a>
+      <a href="#products">محصولات</a>
+      <a href="#about">درباره</a>
+      <a href="#contact">تماس</a>
+      <button class="nav-close" aria-label="بستن منو">✕</button>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <main>
+  <section id="hero" class="hero">
+    <img class="hero-img" src="logo.png" alt="فروشگاه آنلاین">
+    <h1>خرید آسان، سریع و مطمئن</h1>
+    <p>محصولات با کیفیت، ارسال سریع و پرداخت امن — همین حالا خرید کنید.</p>
+    <div class="hero-actions">
+      <button class="cta">همین حالا خرید کنید</button>
+      <a class="secondary-btn" href="#products">مشاهده محصولات</a>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="features">
+    <div class="feature">
+      <img src="https://cdn-icons-png.flaticon.com/512/2921/2921222.png" alt="ارسال سریع">
+      <h3>ارسال سریع</h3>
+      <p>تحویل در کمترین زمان ممکن در شهر شما.</p>
+    </div>
+    <div class="feature">
+      <img src="https://cdn-icons-png.flaticon.com/512/2919/2919592.png" alt="پرداخت امن">
+      <h3>پرداخت امن</h3>
+      <p>پرداخت امن بانکی و درگاه‌های معتبر.</p>
+    </div>
+    <div class="feature">
+      <img src="https://cdn-icons-png.flaticon.com/512/686/686308.png" alt="مرجوعی">
+      <h3>بازگشت وجه</h3>
+      <p>ضمانت بازگشت وجه در صورت مشکل در سفارش.</p>
+    </div>
+  </section>
+
+  <!-- Products (horizontal scroll) -->
+  <section id="products" class="products">
+    <h2>محصولات پرطرفدار</h2>
+    <div class="product-list" tabindex="0">
+      <article class="product-card">
+        <img src="https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg?auto=compress&cs=tinysrgb&w=600" alt="کفش اسپرت">
+        <div class="prod-body">
+          <h4>کفش اسپرت</h4>
+          <p class="price">۱,۲۰۰,۰۰۰ تومان</p>
+          <button class="add-cart">افزودن به سبد</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <img src="watch.png" alt="هدفون">
+        <div class="prod-body">
+          <h4>ساعت هوشمند</h4>
+          <p class="price">۷۵۰,۰۰۰ تومان</p>
+          <button class="add-cart">افزودن به سبد</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <img src="https://images.pexels.com/photos/276517/pexels-photo-276517.jpeg?auto=compress&cs=tinysrgb&w=600" alt="ساعت هوشمند">
+        <div class="prod-body">
+          <h4>دوچرخه </h4>
+          <p class="price">۲,۵۰۰,۰۰۰ تومان</p>
+          <button class="add-cart">افزودن به سبد</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <img src="purse.png" alt="کیف">
+        <div class="prod-body">
+          <h4>کیف روزمره</h4>
+          <p class="price">۴۸۰,۰۰۰ تومان</p>
+          <button class="add-cart">افزودن به سبد</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2 dir="rtl">درباره Bazaaria</h2>
+    <p dir="rtl">بازاریا یک فروشگاه اینترنتی است که با تمرکز بر کیفیت و تجربه مشتری، بهترین محصولات را با ارسال سریع و پشتیبانی مناسب ارائه می‌دهد.</p>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section id="contact" class="contact">
+    <h2>نیاز به کمک دارید؟</h2>
+    <p dir="rtl">با پشتیبانی ما در تماس باشید یا سفارش‌های سازمانی خود را ثبت کنید.</p>
+    <button class="cta">تماس با پشتیبانی</button>
+  </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="copy">© 2025 Bazaaria</div>
+    <div class="socials">
+      <a href="#">اینستاگرام</a>
+      <a href="#">تلگرام</a>
+      <a href="#">لینکدین</a>
+    </div>
+  </footer>
+</body>
+</html>
